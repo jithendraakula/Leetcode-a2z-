@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0350-intersection-of-two-arrays-ii) |
 ## String
@@ -99,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0202-happy-number) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
