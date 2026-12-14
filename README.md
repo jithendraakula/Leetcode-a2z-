@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0374-guess-number-higher-or-lower](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0374-guess-number-higher-or-lower) |
 ## String
 |  |
 | ------- |
@@ -104,4 +105,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
