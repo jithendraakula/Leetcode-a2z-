@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0128-longest-consecutive-sequence) |
 | [0349-intersection-of-two-arrays](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0643-maximum-average-subarray-i](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0724-find-pivot-index) |
 | [1470-shuffle-the-array](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/1470-shuffle-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -106,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0278-first-bad-version](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0374-guess-number-higher-or-lower) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
