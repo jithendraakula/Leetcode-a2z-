@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0202-happy-number) |
+| [0367-valid-perfect-square](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0367-valid-perfect-square) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0374-guess-number-higher-or-lower) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/jithendraakula/Leetcode-a2z-/tree/master/0852-peak-index-in-a-mountain-array) |
 ## String
